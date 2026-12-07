@@ -38,6 +38,39 @@ Stop
 
 ## Program:
 
+Name : SHAABIN R S
+
+Register Number : 212224230259
+
+```
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class jm : MonoBehaviour
+{
+    // Start is called before the first frame update
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        transform.RotateAround(Vector3.right, Vector3.up, 70 * Time.deltaTime);
+    }
+}
+
+```
+
 ## Output:
 
+<img width="1046" height="552" alt="image" src="https://github.com/user-attachments/assets/65762cf3-590e-48c9-91bf-5e2f579a509d" />
+
+
 ## Result:
+
+Thus a 3D application for rotating the gaming objects in unity is developed successfully.
+
+
